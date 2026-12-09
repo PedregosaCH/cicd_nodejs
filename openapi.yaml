@@ -9,31 +9,31 @@ servers:
 paths:
   /health:
     get:
-      operationId: getHealth
+      #operationId: getHealth
       summary: Salud del proceso
       responses:
         '200': { description: OK }
   /ready:
     get:
-      operationId: getReady
+      #operationId: getReady
       summary: Disponibilidad del repositorio de datos
       responses:
         '200': { description: OK }
         '503': { description: No disponible }
   /version:
     get:
-      operationId: getVersion
+      #operationId: getVersion
       summary: Versión desplegada
       responses:
         '200': { description: OK }
   /tasks:
     get:
-      operationId: listTasks
+      #operationId: listTasks
       summary: Lista las tareas
       responses:
         '200': { description: Lista de tareas }
     post:
-      operationId: createTask
+      #operationId: createTask
       summary: Crea una tarea
       requestBody:
         required: true
@@ -49,7 +49,7 @@ paths:
         '400': { description: Título no válido }
   /tasks/{id}/complete:
     patch:
-      operationId: completeTask
+      #operationId: completeTask
       summary: Marca tarea como completada
       parameters:
         - in: path
